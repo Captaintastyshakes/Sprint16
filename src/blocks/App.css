@@ -12,3 +12,10 @@
   column-gap: 28px;
   row-gap: 28px;
 }
+
+.app__page_mode_pseudomodal {
+  background-size: cover;
+  position: fixed;
+  z-index: 1;
+  background-color: #00000080;
+}

@@ -24,7 +24,9 @@ export default function NewsCardList({
         <h4 onClick={console.log(data)}>OOPSIE DAISIES HANDLER</h4>
       ) : data.length > 0 ? (
         <div className="newsCardList__main">
-          <h3 className="newsCardList__results-title">Search results</h3>
+          {!isSavedNews && (
+            <h3 className="newsCardList__results-title">Search results</h3>
+          )}
           <ul className="newsCardList__grid-container">
             {Array.isArray(data) &&
               data.map((datum) => {

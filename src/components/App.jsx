@@ -34,7 +34,7 @@ export default function App() {
 
   const closeModals = () => {
     setLoginModalState(false);
-    setRegisterModalState(false);
+    setRegisterModalState(!registerModalState);
   };
 
   const toggleLoginModal = () => {
@@ -85,7 +85,6 @@ export default function App() {
   const handleSignupSubmit = (value) => {
     console.log(value);
     setUserArray([...userArray, value]);
-    closeModals();
   };
 
   const resetArticles = () => {
@@ -102,6 +101,7 @@ export default function App() {
         setActiveSearch(true);
         //adding 'like' attribute to all incoming data, again this could probably be handled by the backend and any models I setup
         data.articles.forEach((article) => {
+          article.keyword = searchValue; //NEW ADDITION: adding keyword to each article for use in saved news page
           if (
             likedArticles.some((saved) => {
               return article.url == saved.url;

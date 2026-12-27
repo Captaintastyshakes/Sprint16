@@ -19,3 +19,35 @@
   row-gap: 7px;
   padding: 0;
 }
+
+.savedNews__keywords-list {
+  display: flex;
+  flex-direction: row;
+  column-gap: 7px;
+  margin-top: 30px;
+  margin-bottom: 56px;
+}
+.savedNews__keywords-list-item {
+  margin-top: 0;
+  font-family: "Roboto";
+  font-weight: 400;
+}
+
+.savedNews__header {
+  font-family: "Roboto";
+  font-weight: 400;
+  color: rgba(26, 27, 34, 0.5);
+  margin-top: 40px;
+  margin-bottom: 0;
+  margin-left: 15px;
+}
+
+.savedNews__subheader {
+  font-family: "Roboto Slab";
+  font-weight: 400;
+  color: black;
+  width: 530px;
+  margin-top: 28px;
+  margin-bottom: 0;
+  margin-left: 15px;
+}

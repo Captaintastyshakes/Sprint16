@@ -63,7 +63,7 @@ export default function LoginModal({
               <label className="modalWithForm__label loginModal__form-label loginModal__form-label_type_email">
                 Email
                 <input
-                  className="modalWithForm__label loginModal__input loginModal__input_type_email"
+                  className="loginModal__input loginModal__input_type_email"
                   type="email"
                   placeholder="Enter email"
                   onInput={handleEmailInput}
@@ -75,7 +75,7 @@ export default function LoginModal({
               <label className="modalWithForm__label loginModal__form-label loginModal__form-label_type_password">
                 Password
                 <input
-                  className="modalWithForm__label loginModal__input loginModal__input_type_password"
+                  className="loginModal__input loginModal__input_type_password"
                   type="password"
                   placeholder="Enter password"
                   onInput={handlePasswordInput}

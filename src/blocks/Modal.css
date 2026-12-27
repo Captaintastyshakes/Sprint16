@@ -32,7 +32,12 @@
   transition: visibility 0.4s;
 }
 
-@media screen and (width < 440px) {
+.modal_type_pseudo {
+  left: 0;
+  right: 0;
+}
+
+@media screen and (width < 495px) {
   .modal__box {
     width: 90%;
   }

@@ -1,0 +1,18 @@
+.submittedModal__main {
+  height: 182px;
+}
+.submittedModal__title {
+  text-align: left;
+  margin-left: 36px;
+  font-family: "Roboto";
+  font-weight: 900;
+  size: 24px;
+}
+.submittedModal__submit-button {
+  text-align: left;
+  margin-left: 36px;
+  padding-left: 0;
+}
+.submittedModal__text-wrapper {
+  margin-top: 27px;
+}

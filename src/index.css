@@ -13,13 +13,6 @@
 @import url("./blocks/PreLoader.css");
 @import url("./blocks/SavedNews.css");
 @import url("./blocks/SearchForm.css");
-
-@font-face {
-  src: url("./vendor/fonts/RobotoSlab-Medium.ttf") format("TTF");
-  font-family: "Roboto Slab";
-}
-
-@font-face {
-  src: url("./vendor/fonts/Roboto-Medium.ttf") format("TTF");
-  font-family: "Roboto";
-}
+@import url("./blocks/SubmittedModal.css");
+@import url("./blocks/Body.css");
+@import url("./vendor/fonts/Fonts.css");

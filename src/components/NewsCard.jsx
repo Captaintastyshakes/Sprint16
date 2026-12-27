@@ -2,6 +2,8 @@ import React from "react";
 import bookmarkDefault from "../assets/bookmark_1.svg";
 import bookmarkHover from "../assets/bookmark2.svg";
 import bookmarkActive from "../assets/bookmark.svg";
+import trash from "../assets/trash.svg";
+import trashdull from "../assets/trashdull.svg";
 
 export default function NewsCard({
   data,
@@ -23,6 +25,7 @@ export default function NewsCard({
     urlToImage,
     publishedAt,
     liked,
+    keyword,
   } = data;
 
   const [hoverPromptState, setHoverPromptState] = React.useState(false);
@@ -58,6 +61,8 @@ export default function NewsCard({
     likeHandler(data);
   };
 
+  const capitalizedKeyword = keyword.charAt(0).toUpperCase() + keyword.slice(1);
+
   return (
     <>
       <li className="newsCard__main">
@@ -87,7 +92,9 @@ export default function NewsCard({
               alt="remove-icon"
               src={
                 viewingSavedNews
-                  ? bookmarkActive
+                  ? hoverPromptState
+                    ? trash
+                    : trashdull
                   : hoverPromptState
                     ? bookmarkDefault
                     : bookmarkActive
@@ -120,6 +127,9 @@ export default function NewsCard({
               }
             />
           </button>
+        )}
+        {viewingSavedNews && (
+          <p className="newsCard__icon_type_keyword">{capitalizedKeyword}</p>
         )}
         <a className="newsCard__hyperlink" href={url} target="_blank">
           <img

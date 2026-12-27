@@ -103,3 +103,9 @@
   justify-content: right;
   align-self: center;
 }
+
+@media screen and (width < 805px) {
+  .modalWithForm__main {
+    height: 100vh;
+  }
+}
