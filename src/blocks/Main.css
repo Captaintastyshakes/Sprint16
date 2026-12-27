@@ -1,4 +1,3 @@
-/*marking for pull request analysis*/
 .main__main {
   display: flex;
   flex-direction: column;
@@ -9,7 +8,10 @@
 }
 
 .main__title {
-  font-family: "Roboto SlabB";
+  font-family: "Roboto Slab";
+  font-weight: 400;
+  font-size: 60px;
+  margin: 0;
 }
 .main__content-wrapper {
   width: 100%;
@@ -21,6 +23,7 @@
   align-items: center;
   padding: 0;
   row-gap: 10px;
+  justify-content: center;
 }
 
 .main__sub-wrapper {
@@ -36,6 +39,10 @@
 .main__titles-wrapper {
   color: white;
   text-align: center;
+  width: 608px;
+  height: 128px;
+  align-self: center;
+  margin-bottom: 20px;
 }
 
 @media screen and (width <= 845px) {
@@ -47,5 +54,21 @@
 @media screen and (width <= 805px) {
   .main__sub-wrapper {
     width: 90%;
+  }
+  .main__titles-wrapper {
+    width: 100%;
+  }
+}
+
+@media screen and (width <= 450px) {
+  .main__title {
+    font-size: 30px;
+  }
+  .main__titles-wrapper {
+    margin-top: 10%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20%;
+    justify-content: space-between;
   }
 }

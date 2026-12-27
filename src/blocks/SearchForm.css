@@ -1,4 +1,3 @@
-/*marking for pull request analysis*/
 .searchForm__main {
   width: 100%;
   display: flex;
@@ -10,7 +9,7 @@
   flex-direction: row;
   justify-content: space-around;
   position: relative;
-  left: 8%;
+  left: 7%;
 }
 .searchForm__input-label {
   width: 608px;
@@ -58,19 +57,21 @@
   .searchForm__form {
     flex-direction: column;
     left: 0;
-    width: 25%;
+    width: 90%;
     min-width: 100px;
   }
   .searchForm__input {
     width: 100%;
+    text-align: center;
   }
   .searchForm__input-label {
-    max-width: 168px;
     width: 100%;
   }
   .searchForm__submit-button {
     right: 0;
     width: 100%;
+    text-align: center;
+    padding-left: 2%;
   }
 
   .searchForm__main {

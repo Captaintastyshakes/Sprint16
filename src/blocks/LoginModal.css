@@ -1,6 +1,6 @@
-/*marking for pull request analysis*/
 .loginModal__main {
   justify-items: center;
+  width: 100%;
 }
 .loginModal__form-label {
   background: none;

@@ -1,4 +1,3 @@
-/*marking for pull request analysis*/
 .app__page {
   width: 100%;
   max-width: 1460px;
@@ -12,4 +11,11 @@
   justify-self: center;
   column-gap: 28px;
   row-gap: 28px;
+}
+
+.app__page_mode_pseudomodal {
+  background-size: cover;
+  position: fixed;
+  z-index: 1;
+  background-color: #00000080;
 }
