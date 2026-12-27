@@ -1,9 +1,9 @@
 @font-face {
-  src: url("./vendor/fonts/RobotoSlab-Medium.ttf") format("TTF");
+  src: url("./RobotoSlab-Medium.ttf") format("TTF");
   font-family: "Roboto Slab";
 }
 
 @font-face {
-  src: url("./vendor/fonts/Roboto-Medium.ttf") format("TTF");
+  src: url("./Roboto-Medium.ttf") format("TTF");
   font-family: "Roboto";
 }
